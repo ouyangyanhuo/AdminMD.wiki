@@ -4,7 +4,7 @@ This bug was in all version.
 
 It isn't theme's bug,is Typecho's bug
 
-So,how to make this bug?
+So,how to solve this bug?
 
 # Way
 
